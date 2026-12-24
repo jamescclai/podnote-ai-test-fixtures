@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>紙舟氣象臺 // Paper Boat Observatory</title>
+    <link>https://jamescclai.github.io/podnote-ai-test-fixtures/feed.xml</link>
+    <description>Original bilingual field notes from a fictional canal. Synthetic test data only.</description>
+    <language>zh-TW</language>
+    <item>
+      <title>第 001 集：十三座橋的晨霧</title>
+      <guid isPermaLink="false">urn:uuid:0ad77a73-90bc-4f46-a3ff-9a7f9fdcb701</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Four paper boats pass thirteen bridges. No audio is attached.</description>
+      <podcast:transcript url="https://jamescclai.github.io/podnote-ai-test-fixtures/episode-001.vtt" type="text/vtt" language="zh-TW" />
+    </item>
+  </channel>
+</rss>
