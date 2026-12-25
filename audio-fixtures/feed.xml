@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Paper Boat Observatory | Audio Tests</title>
+    <link>https://jamescclai.github.io/podnote-ai-test-fixtures/audio-fixtures/feed.xml</link>
+    <description>Original synthetic audio fixtures for testing RSS enclosure handling.</description>
+    <language>en</language>
+    <item>
+      <title>Five Seconds of Silence</title>
+      <guid isPermaLink="false">urn:uuid:b8d310bc-51da-46cf-8bf2-f33e084c332a</guid>
+      <description>Exactly 80000 zero-valued mono PCM samples at 16000 Hz.</description>
+      <enclosure url="https://jamescclai.github.io/podnote-ai-test-fixtures/audio-fixtures/episode-001.wav" length="160044" type="audio/wav" />
+    </item>
+  </channel>
+</rss>
